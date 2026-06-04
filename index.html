@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Faneti - Servicios profesionales en instalaciones eléctricas, telecomunicaciones y tratamientos de agua." />
+  <title>Faneti | Soluciones Técnicas Profesionales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__logo">
+        <img src="https://cdn.prod.website-files.com/691a29971ad346af15061c50/691a2fa6c60a0860559cfd49_LOGO%20FANETI.svg"
+             alt="Faneti" class="navbar__logo-img" />
+      </a>
+
+      <nav class="navbar__nav" id="nav-menu" role="navigation" aria-label="Menú principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Inicio</a></li>
+          <li><a href="#servicios" class="nav-link">Servicios</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contacto" class="btn btn--primary navbar__cta">Solicitar presupuesto</a>
+
+      <button class="navbar__burger" id="burger-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Instalaciones Eléctricas y Redes</p>
+          <h1 class="hero__title">Soluciones eléctricas y de redes que <span class="text-accent">puedes confiar</span></h1>
+          <p class="hero__subtitle">Instalaciones eléctricas, cableado estructurado y tratamientos de agua para hogares y empresas. Profesionalidad, seguridad y eficiencia en cada proyecto.</p>
+          <div class="hero__actions">
+            <a href="#contacto" class="btn btn--primary btn--lg">Solicitar presupuesto</a>
+            <a href="#servicios" class="btn btn--ghost btn--lg">Ver servicios</a>
+          </div>
+          <div class="hero__stats" role="list">
+            <div class="stat" role="listitem">
+              <span class="stat__value">+200</span>
+              <span class="stat__label">Proyectos completados</span>
+            </div>
+            <div class="stat__divider" aria-hidden="true"></div>
+            <div class="stat" role="listitem">
+              <span class="stat__value">15+</span>
+              <span class="stat__label">Años de experiencia</span>
+            </div>
+            <div class="stat__divider" aria-hidden="true"></div>
+            <div class="stat" role="listitem">
+              <span class="stat__value">100%</span>
+              <span class="stat__label">Satisfacción garantizada</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__image" aria-hidden="true">
+          <img src="Personaje-01.png" alt="Técnico de Faneti" class="hero__character" />
+        </div>
+      </div>
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <svg width="20" height="28" viewBox="0 0 20 28" fill="none"><rect x="1" y="1" width="18" height="26" rx="9" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="8" r="2.5" fill="currentColor"><animate attributeName="cy" values="8;18;8" dur="2s" repeatCount="indefinite"/></circle></svg>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="services" id="servicios">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Nuestros servicios</p>
+          <h2 class="section-title">Todo lo que necesitas en un solo lugar</h2>
+          <p class="section-subtitle">Ofrecemos soluciones integrales con los más altos estándares de calidad y seguridad.</p>
+        </div>
+
+        <div class="services__grid">
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 4H6C4.9 4 4 4.9 4 6V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M22 4H26C27.1 4 28 4.9 28 6V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M10 28H6C4.9 28 4 27.1 4 26V22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M22 28H26C27.1 28 28 27.1 28 26V22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M16 10V16M13 13H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="16" cy="16" r="5" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Instalaciones Eléctricas</h3>
+            <p class="service-card__desc">Instalaciones eléctricas residenciales y comerciales con los más altos estándares de seguridad. Reparaciones, actualizaciones y soluciones de iluminación.</p>
+            <ul class="service-card__list">
+              <li>Instalaciones residenciales y comerciales</li>
+              <li>Reparaciones y averías eléctricas</li>
+              <li>Actualización y modernización de sistemas</li>
+              <li>Soluciones de iluminación</li>
+            </ul>
+          </article>
+
+          <article class="service-card service-card--featured">
+            <div class="service-card__badge">Más demandado</div>
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="8" width="24" height="16" rx="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M4 12H28" stroke="currentColor" stroke-width="2"/>
+                <circle cx="16" cy="20" r="2" fill="currentColor"/>
+                <path d="M11 20H8M24 20H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Redes y Cableado Estructurado</h3>
+            <p class="service-card__desc">Diseño e instalación de redes y cableado estructurado para hogares y empresas. Configuración técnica y soporte para tu infraestructura de red.</p>
+            <ul class="service-card__list">
+              <li>Cableado estructurado Cat6/Cat7</li>
+              <li>Redes WiFi y configuración técnica</li>
+              <li>Sistemas de seguridad y acceso</li>
+              <li>Soporte técnico y mantenimiento</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 4C16 4 8 10 8 18C8 22.4 11.6 26 16 26C20.4 26 24 22.4 24 18C24 10 16 4 16 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M11 20C11 20 13 22 16 22C19 22 21 20 21 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M16 10V16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Tratamientos de Agua</h3>
+            <p class="service-card__desc">Sistemas de osmosis inversa y tratamiento de agua para hogares y negocios. Agua de calidad garantizada con instalaciones eficientes y duraderas.</p>
+            <ul class="service-card__list">
+              <li>Osmosis inversa doméstica e industrial</li>
+              <li>Filtración y purificación de agua</li>
+              <li>Descalcificadores y ablandadores</li>
+              <li>Mantenimiento de instalaciones</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="why-us">
+      <div class="container">
+        <div class="why-us__inner">
+          <div class="why-us__text">
+            <p class="section-eyebrow">Por qué Faneti</p>
+            <h2 class="section-title">Profesionalidad y calidad en cada proyecto</h2>
+            <p class="why-us__body">Llevamos más de 15 años ofreciendo soluciones técnicas a empresas y particulares. Nuestro equipo certificado garantiza el cumplimiento de todas las normativas vigentes y los más altos estándares de seguridad.</p>
+            <a href="#contacto" class="btn btn--primary">Hablemos de tu proyecto</a>
+          </div>
+          <div class="why-us__features">
+            <div class="feature">
+              <div class="feature__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2L13.5 8.5H20L14.5 12.5L17 19L11 15L5 19L7.5 12.5L2 8.5H8.5L11 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="feature__title">Certificados y homologados</h3>
+                <p class="feature__desc">Trabajamos con todas las normativas vigentes y certificaciones del sector.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M7 11L10 14L15 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="feature__title">Garantía en todos los trabajos</h3>
+                <p class="feature__desc">Respaldamos cada instalación con garantía de mano de obra y materiales.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M2 11C2 11 5 5 11 5C17 5 20 11 20 11C20 11 17 17 11 17C5 17 2 11 2 11Z" stroke="currentColor" stroke-width="1.8"/><circle cx="11" cy="11" r="3" stroke="currentColor" stroke-width="1.8"/></svg>
+              </div>
+              <div>
+                <h3 class="feature__title">Atención personalizada</h3>
+                <p class="feature__desc">Cada proyecto es único. Te acompañamos desde el diseño hasta la entrega.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2V6M11 16V20M2 11H6M16 11H20M4.93 4.93L7.76 7.76M14.24 14.24L17.07 17.07M17.07 4.93L14.24 7.76M7.76 14.24L4.93 17.07" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h3 class="feature__title">Respuesta rápida</h3>
+                <p class="feature__desc">Presupuesto sin compromiso en menos de 24 horas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Contacto</p>
+          <h2 class="section-title">¿Tienes un proyecto en mente?</h2>
+          <p class="section-subtitle">Cuéntanos qué necesitas y te enviamos un presupuesto sin compromiso.</p>
+        </div>
+
+        <div class="contact__inner">
+          <form class="contact-form" id="contact-form" novalidate>
+            <!-- Web3Forms: obtén tu access_key gratis en https://web3forms.com → introduce juan@faneti.es -->
+            <input type="hidden" name="access_key" value="7ed19df3-2c03-4547-a0e5-932efa19011e" />
+            <input type="hidden" name="subject" value="Nueva solicitud de presupuesto — Faneti" />
+            <input type="hidden" name="from_name" value="Web Faneti" />
+            <input type="hidden" name="redirect" value="false" />
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Nombre completo <span class="required" aria-hidden="true">*</span><span class="sr-only">(requerido)</span></label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Juan García" required autocomplete="name" />
+                <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Correo electrónico <span class="required" aria-hidden="true">*</span><span class="sr-only">(requerido)</span></label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="juan@empresa.com" required autocomplete="email" />
+                <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone" class="form-label">Teléfono</label>
+              <input type="tel" id="phone" name="phone" class="form-input" placeholder="+34 600 000 000" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="service" class="form-label">Servicio de interés <span class="required" aria-hidden="true">*</span><span class="sr-only">(requerido)</span></label>
+              <select id="service" name="service" class="form-input form-select" required>
+                <option value="" disabled selected>Selecciona un servicio</option>
+                <option value="electrica">Instalaciones Eléctricas</option>
+                <option value="telecom">Telecomunicaciones</option>
+                <option value="agua">Tratamientos de Agua</option>
+                <option value="otro">Otro / Consulta general</option>
+              </select>
+              <span class="form-error" id="service-error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Descripción del proyecto <span class="required" aria-hidden="true">*</span><span class="sr-only">(requerido)</span></label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Describe brevemente el trabajo que necesitas..." rows="5" required></textarea>
+              <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+              <span class="btn-text">Enviar solicitud</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+            <div class="form-success" id="form-success" role="alert" aria-live="polite" hidden>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              ¡Mensaje enviado! Te contactaremos en menos de 24 horas.
+            </div>
+          </form>
+
+          <aside class="contact-info" aria-label="Información de contacto">
+            <h3 class="contact-info__title">Información de contacto</h3>
+            <ul class="contact-info__list">
+              <li class="contact-info__item">
+                <span class="contact-info__icon contact-info__icon--whatsapp" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </span>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <a href="https://wa.me/34662233676" target="_blank" rel="noopener">+34 662 233 676</a>
+                </div>
+              </li>
+              <li class="contact-info__item">
+                <span class="contact-info__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 4H8L10 8L7.5 9.5C8.5 11.5 10.5 13.5 12.5 14.5L14 12L18 14V19C18 19 15 21 10 16C5 11 3 8 3 8V4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                </span>
+                <div>
+                  <strong>Teléfono</strong>
+                  <a href="tel:+34662233676">+34 662 233 676</a>
+                </div>
+              </li>
+              <li class="contact-info__item">
+                <span class="contact-info__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M10 5V10L13 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </span>
+                <div>
+                  <strong>Horario</strong>
+                  <span>Lun – Vie: 8:00 – 18:00</span>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#inicio" class="footer__logo-link">
+          <img src="https://cdn.prod.website-files.com/691a29971ad346af15061c50/691a2fa6c60a0860559cfd49_LOGO%20FANETI.svg"
+               alt="Faneti" class="footer__logo-img" />
+        </a>
+        <p class="footer__tagline">Soluciones eléctricas y de redes que puedes confiar.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div class="footer__services">
+        <ul>
+          <li>Instalaciones Eléctricas</li>
+          <li>Telecomunicaciones</li>
+          <li>Tratamientos de Agua</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; <span id="footer-year"></span> Faneti. Todos los derechos reservados.</p>
+        <div class="footer__legal">
+          <a href="aviso-legal.html">Aviso Legal</a>
+          <span class="footer__legal-sep" aria-hidden="true">·</span>
+          <a href="privacidad.html">Política de Privacidad</a>
+          <span class="footer__legal-sep" aria-hidden="true">·</span>
+          <a href="cookies.html">Política de Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#inicio" class="back-to-top" id="back-to-top" aria-label="Volver arriba">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 15V5M5 10L10 5L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <script src="main.js"></script>
+  <script src="cookie-consent.js"></script>
+</body>
+</html>
